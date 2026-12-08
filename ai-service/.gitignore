@@ -39,3 +39,7 @@ checkpoints/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local annotation resources
+/data/handwriting/annotation_queue.csv
+/data/handwriting/manifest_template.csv
