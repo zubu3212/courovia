@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model download caches
+.cache/
+*.incomplete
+*.lock
+
+# Incomplete Qwen models
+/models/curovia-handoff/qwen-base/
+/models/curovia-handoff/qwen-base-nf4/
+
+# Local handwriting training data
+/data/handwriting/ocr_candidates/
+
+# Runtime logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Temporary files and checkpoints
+*.tmp
+.ipynb_checkpoints/
+checkpoints/
+
+# Testing cache
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local annotation resources
+/data/handwriting/annotation_queue.csv
+/data/handwriting/manifest_template.csv
